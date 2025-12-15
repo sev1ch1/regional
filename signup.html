@@ -1,0 +1,556 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация - ЦТРТЛТ</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="modals.css">
+</head>
+<body>
+    <header class="header-top" id="headerTop">
+        <div class="shell">
+            <div class="header-main-content">
+                <div class="header-logo-section">
+                    <a class="logo" href="index.html">
+                        <img src="img/logo.png" alt="ЦТРТЛТ">
+                        <div class="logo-text-full"></div>
+                    </a>
+                </div>
+                <div class="header-right-section">
+                    <form class="header-search" action="#" method="get">
+                        <input type="text" name="word" placeholder="поиск" class="search-input">
+                        <button type="submit" class="search-btn" aria-label="Поиск">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M7 12A5 5 0 1 0 7 2a5 5 0 0 0 0 10zM13 13l-3-3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </form>
+                    <div class="header-phone">
+                        <a href="tel:+78482952211" class="phone-link">
+                            <span class="phone-icon">📞</span>
+                            +7 (8482) 95-22-11
+                        </a>
+                    </div>
+                    <p class="header-slogan">Создаем будущее вместе</p>
+                </div>
+            </div>
+        </div>
+    </header>
+    <nav class="main-nav" id="mainNav">
+            <div class="shell">
+                <button class="nav-toggle" id="navToggle" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="mega-menu" id="megaMenu">
+                    <div class="mega-menu-content">
+                        <div class="mega-menu-column">
+                            <h3>О ЦЕНТРЕ</h3>
+                            <ul>
+                                <li><a href="#" onclick="return false;">О ЦОПП СО</a></li>
+                                <li><a href="#" onclick="return false;">Документы</a></li>
+                                <li><a href="#" onclick="return false;">Структура</a></li>
+                                <li><a href="#" onclick="return false;">Функциональные зоны</a></li>
+                                <li><a href="#" onclick="return false;">Новости</a></li>
+                                <li><a href="#" onclick="return false;">Сотрудничество</a></li>
+                                <li><a href="#" onclick="return false;">Контакты</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h3>ПРОЕКТЫ</h3>
+                            <ul>
+                                <li><a href="#" onclick="return false;">Собственные проекты</a></li>
+                                <li><a href="#" onclick="return false;">Проект "Содействие занятости"</a></li>
+                                <li><a href="#" onclick="return false;">Аналитика, мониторинг и прогнозирование</a></li>
+                                <li><a href="#" onclick="return false;">Мероприятия</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h3>ОБРАЗОВАТЕЛЬНАЯ ДЕЯТЕЛЬНОСТЬ</h3>
+                            <ul>
+                                <li><a href="#" onclick="return false;">Образовательные программы</a></li>
+                                <li><a href="#" onclick="return false;">Демонстрационный экзамен</a></li>
+                                <li><a href="#" onclick="return false;">Повышение квалификации преподавателей и мастеров производственного обучения</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h3>ПРОФОРИЕНТАЦИЯ</h3>
+                            <ul>
+                                <li><a href="#" onclick="return false;">Роль профориентации</a></li>
+                                <li><a href="#" onclick="return false;">Профессиональные пробы</a></li>
+                                <li><a href="#" onclick="return false;">Проект "Профстарт"</a></li>
+                                <li><a href="#" onclick="return false;">Проект "Первая профессия"</a></li>
+                                <li><a href="#" onclick="return false;">Пройти профтест</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h3>НАШИ РЕСУРСЫ</h3>
+                            <ul>
+                                <li><a href="#" onclick="return false;">Материальные, кадровые, методические</a></li>
+                                <li><a href="#" onclick="return false;">Мастерские колледжей и техникумов</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="about.html">Сведения об образовательной организации</a>
+                    <ul class="sub-menu">
+                        <li><a href="index.html#news">Новости</a></li>
+                        <li><a href="about.html">Сведения об образовательной организации</a></li>
+                        <li><a href="programs.html#directions">Направления деятельности</a></li>
+                        <li><a href="about.html#services">Платные услуги</a></li>
+                        <li><a href="about.html#anti-corruption">Противодействие коррупции</a></li>
+                        <li><a href="about.html#docs">Охрана труда</a></li>
+                        <li><a href="index.html#contact">Контакты</a></li>
+                        <li><a href="signup.html#feedback">Обратная связь</a></li>
+                    </ul>
+                </div>
+                <div class="nav-item">
+                    <a href="programs.html">Направления деятельности</a>
+                    <ul class="sub-menu">
+                        <li><a href="programs.html#career">Профессиональная ориентация</a></li>
+                        <li><a href="programs.html#dual">Целевое обучение</a></li>
+                        <li><a href="programs.html#mentors">Наставничество</a></li>
+                        <li><a href="programs.html#dual">Дуальное обучение</a></li>
+                        <li><a href="programs.html#career">Базовый центр карьеры. Горячая линия</a></li>
+                        <li><a href="programs.html">Повышение квалификации пед.кадров</a></li>
+                        <li><a href="programs.html">IT-кафедра</a></li>
+                    </ul>
+                </div>
+                <div class="nav-item">
+                    <a href="index.html#news">Календарь</a>
+                </div>
+                <div class="nav-item">
+                    <a href="#info-systems">Информационные системы</a>
+                </div>
+            </div>
+        </nav>
+
+    <main>
+        <!-- <section class="registration-hero">
+            <div class="shell">
+                <div class="hero-panel">
+                    <p class="kicker">Регистрация</p>
+                    <h1>Выберите сценарий участия</h1>
+                    <p class="hero-sub">Упростили путь регистрации: три сценария для физических лиц, работодателей и учебных заведений. Цвета, типографика и кнопки - в стилистике ЦТРТЛТ.</p>
+                    <div class="hero-tags">
+                        <span class="pill">5 минут</span>
+                        <span class="pill">Без лишних полей</span>
+                        <span class="pill">Готовим персональные маршруты</span>
+                    </div>
+                </div>
+            </div>
+        </section> -->
+
+        <section class="registration-options" id="signup">
+            <div class="shell">
+                <div class="section-head center">
+                    <h2>Выберите свою категорию</h2>
+                    <p>Определите, кем вы заходите на платформу - в будущем откроем точечные формы и модальные окна под каждый сценарий.</p>
+                </div>
+                <div class="reg-grid">
+                    <article class="reg-card">
+                        <div class="reg-icon" aria-hidden="true">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="7" r="4" />
+                                <path d="M6 21a6 6 0 0 1 12 0" />
+                            </svg>
+                        </div>
+                        <h3>Индивидуальный пользователь</h3>
+                        <p class="muted">Взрослые, студенты, школьники. Быстрый старт, персональные рекомендации и запись на мероприятия.</p>
+                        <ul class="reg-bullets">
+                            <li>Запись на профпробы, консультации и мероприятия</li>
+                            <li>Подбор программ и напоминания о дедлайнах</li>
+                            <li>Доступ к цифровым сервисам ЦТРТЛТ</li>
+                        </ul>
+                        <div class="reg-cta-row">
+                            <button class="btn category-btn" type="button" data-category="individual" data-modal-target="individual">Зарегистрироваться</button>
+                        </div>
+                    </article>
+
+                    <article class="reg-card">
+                        <div class="reg-icon" aria-hidden="true">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 7h16v10H4z" />
+                                <path d="M4 11h16" />
+                                <path d="M8 15h2" />
+                            </svg>
+                        </div>
+                        <h3>Предприятие / организация</h3>
+                        <p class="muted">Государственные и частные компании, службы персонала, HR-отделы.</p>
+                        <ul class="reg-bullets">
+                            <li>Регистрация вакансий и участие в дуальных проектах</li>
+                            <li>Наставничество, сотрудничество с колледжами</li>
+                            <li>Поддержка сопровождения целевого обучения</li>
+                        </ul>
+                        <div class="reg-cta-row">
+                            <button class="btn category-btn" type="button" data-category="org" data-modal-target="org">Зарегистрироваться</button>
+                        </div>
+                    </article>
+
+                    <article class="reg-card">
+                        <div class="reg-icon" aria-hidden="true">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16v12H4z" />
+                                <path d="M4 10h16" />
+                                <path d="M8 22h8" />
+                                <path d="M10 16v6" />
+                                <path d="M14 16v6" />
+                            </svg>
+                        </div>
+                        <h3>Учебное заведение</h3>
+                        <p class="muted">Колледжи, техникумы, центры допобразования и учебные центры предприятий.</p>
+                        <ul class="reg-bullets">
+                            <li>Заявки на совместные программы и мастерские</li>
+                            <li>Календарь мероприятий и профориентационных проектов</li>
+                            <li>Отчетность и обмен данными через личный кабинет</li>
+                        </ul>
+                        <div class="reg-cta-row">
+                            <button class="btn category-btn" type="button" data-category="edu" data-modal-target="edu">Зарегистрироваться</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="registration-help" id="feedback">
+            <div class="shell help-grid">
+                <div class="help-card">
+                    <h3>Нужна помощь?</h3>
+                    <p>Позвоните или напишите - подскажем, какой тип регистрации выбрать и что подготовить.</p>
+                    <div class="help-actions">
+                        <a class="btn" href="tel:+78482952211">Позвонить</a>
+                        <a class="link-ghost" href="mailto:ctrtlt@63edu.ru">Написать</a>
+                    </div>
+                    <p class="muted">Работаем в будни, заявки на почту принимаем круглосуточно.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Модалки регистрации -->
+    <div class="form-modal modal-root" id="modal-individual" aria-hidden="true">
+        <div class="modal-backdrop" data-close="modal"></div>
+        <div class="modal-window" role="dialog" aria-modal="true">
+            <button type="button" class="modal-close" data-close="modal" aria-label="Закрыть"></button>
+            <h2 class="modal-title">Регистрация пользователя</h2>
+            <p class="modal-subtitle">Быстрая регистрация для школьников, студентов и взрослых пользователей.</p>
+            <form class="modal-form" id="form-individual">
+                <div class="form-grid">
+                    <div class="form-row">
+                        <label for="ind-lastname">Фамилия *</label>
+                        <input id="ind-lastname" name="lastname" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="ind-firstname">Имя *</label>
+                        <input id="ind-firstname" name="firstname" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="ind-middlename">Отчество</label>
+                        <input id="ind-middlename" name="middlename">
+                    </div>
+                    <div class="form-row">
+                        <label for="ind-phone">Номер телефона *</label>
+                        <input id="ind-phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                </div>
+                <div class="form-grid">
+                    <div class="form-row">
+                        <label for="ind-email">E-mail *</label>
+                        <input id="ind-email" type="email" name="email" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="ind-pass">Пароль *</label>
+                        <input id="ind-pass" type="password" name="password" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="ind-pass2">Пароль ещё раз *</label>
+                        <input id="ind-pass2" type="password" name="password_repeat" required>
+                    </div>
+                </div>
+                <div class="agree-row">
+                    <input type="checkbox" id="ind-agree" required>
+                    <label for="ind-agree">Я принимаю условия передачи информации и даю своё согласие на обработку персональных данных.</label>
+                </div>
+                <div class="agree-row">
+                    <input type="checkbox" id="ind-mailing" checked>
+                    <label for="ind-mailing">Я согласен получать рассылку на почту от ЦОПП СО (отписаться можно в любой момент).</label>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn">Зарегистрироваться</button>
+                    <button type="button" class="link-ghost" data-close="modal">Отмена</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="form-modal modal-root" id="modal-org" aria-hidden="true">
+        <div class="modal-backdrop" data-close="modal"></div>
+        <div class="modal-window" role="dialog" aria-modal="true">
+            <button type="button" class="modal-close" data-close="modal" aria-label="Закрыть"></button>
+            <h2 class="modal-title">Регистрация организации</h2>
+            <p class="modal-subtitle">Для представителей предприятий и HR-служб.</p>
+            <form class="modal-form" id="form-org">
+                <div class="pill-row">
+                    <span class="pill">Представитель организации</span>
+                </div>
+                <div class="form-grid">
+                    <div class="form-row">
+                        <label for="org-lastname">Фамилия *</label>
+                        <input id="org-lastname" name="lastname" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="org-firstname">Имя *</label>
+                        <input id="org-firstname" name="firstname" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="org-middlename">Отчество</label>
+                        <input id="org-middlename" name="middlename">
+                    </div>
+                    <div class="form-row">
+                        <label for="org-phone">Номер телефона *</label>
+                        <input id="org-phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="org-position">Должность *</label>
+                        <input id="org-position" name="position" required>
+                    </div>
+                </div>
+                <div class="pill-row">
+                    <span class="pill">Организация</span>
+                </div>
+                <div class="form-row">
+                    <label for="org-name">Название *</label>
+                    <input id="org-name" name="orgname" required>
+                </div>
+                <div class="form-row">
+                    <label for="org-desc">Описание деятельности *</label>
+                    <textarea id="org-desc" name="orgdesc" required></textarea>
+                </div>
+                <div class="pill-row">
+                    <span class="pill">E-mail и пароль</span>
+                </div>
+                <div class="form-grid">
+                    <div class="form-row">
+                        <label for="org-email">E-mail *</label>
+                        <input id="org-email" type="email" name="email" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="org-pass">Пароль *</label>
+                        <input id="org-pass" type="password" name="password" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="org-pass2">Пароль ещё раз *</label>
+                        <input id="org-pass2" type="password" name="password_repeat" required>
+                    </div>
+                </div>
+                <div class="agree-row">
+                    <input type="checkbox" id="org-agree" required>
+                    <label for="org-agree">Я принимаю условия передачи информации и даю своё согласие на обработку персональных данных.</label>
+                </div>
+                <div class="agree-row">
+                    <input type="checkbox" id="org-mailing" checked>
+                    <label for="org-mailing">Я согласен получать рассылку на почту от ЦОПП СО (отписаться можно в любой момент).</label>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn">Подать заявку</button>
+                    <button type="button" class="link-ghost" data-close="modal">Отмена</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="form-modal modal-root" id="modal-edu" aria-hidden="true">
+        <div class="modal-backdrop" data-close="modal"></div>
+        <div class="modal-window" role="dialog" aria-modal="true">
+            <button type="button" class="modal-close" data-close="modal" aria-label="Закрыть"></button>
+            <h2 class="modal-title">Регистрация учебного заведения</h2>
+            <p class="modal-subtitle">Для колледжей, техникумов и центров допобразования.</p>
+            <form class="modal-form" id="form-edu">
+                <div class="pill-row">
+                    <span class="pill">Представитель учебного заведения</span>
+                </div>
+                <div class="form-grid">
+                    <div class="form-row">
+                        <label for="edu-lastname">Фамилия *</label>
+                        <input id="edu-lastname" name="lastname" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="edu-firstname">Имя *</label>
+                        <input id="edu-firstname" name="firstname" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="edu-middlename">Отчество</label>
+                        <input id="edu-middlename" name="middlename">
+                    </div>
+                    <div class="form-row">
+                        <label for="edu-phone">Номер телефона *</label>
+                        <input id="edu-phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="edu-position">Должность *</label>
+                        <input id="edu-position" name="position" required>
+                    </div>
+                </div>
+                <div class="pill-row">
+                    <span class="pill">Учебное заведение</span>
+                </div>
+                <div class="form-row">
+                    <label for="edu-name">Название *</label>
+                    <input id="edu-name" name="eduname" required>
+                </div>
+                <div class="form-row">
+                    <label for="edu-desc">Описание деятельности *</label>
+                    <textarea id="edu-desc" name="edudesc" required></textarea>
+                </div>
+                <div class="pill-row">
+                    <span class="pill">E-mail и пароль</span>
+                </div>
+                <div class="form-grid">
+                    <div class="form-row">
+                        <label for="edu-email">E-mail *</label>
+                        <input id="edu-email" type="email" name="email" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="edu-pass">Пароль *</label>
+                        <input id="edu-pass" type="password" name="password" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="edu-pass2">Пароль ещё раз *</label>
+                        <input id="edu-pass2" type="password" name="password_repeat" required>
+                    </div>
+                </div>
+                <div class="agree-row">
+                    <input type="checkbox" id="edu-agree" required>
+                    <label for="edu-agree">Я принимаю условия передачи информации и даю своё согласие на обработку персональных данных.</label>
+                </div>
+                <div class="agree-row">
+                    <input type="checkbox" id="edu-mailing" checked>
+                    <label for="edu-mailing">Я согласен получать рассылку на почту от ЦОПП СО (отписаться можно в любой момент).</label>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn">Подать заявку</button>
+                    <button type="button" class="link-ghost" data-close="modal">Отмена</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer-wide">
+        <div class="shell footer-grid">
+            <div class="footer-brand">
+                <a class="logo" href="index.html">
+                    <img src="img/logo.png" alt="ЦТРТЛТ">
+                </a>
+            </div>
+            <div class="footer-nav">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="programs.html">Каталог программ</a></li>
+                    <li><a href="programs.html#career">Профориентация</a></li>
+                    <li><a href="programs.html#dual">Целевое обучение</a></li>
+                    <li><a href="programs.html#mentors">Наставничество</a></li>
+                    <li><a href="index.html#news">Календарь событий</a></li>
+                </ul>
+            </div>
+            <div class="footer-nav">
+                <h4>Документы</h4>
+                <ul>
+                    <li><a href="about.html">Сведения об организации</a></li>
+                    <li><a href="about.html#docs">Документы</a></li>
+                    <li><a href="about.html#services">Платные услуги</a></li>
+                    <li><a href="about.html#anti-corruption">Противодействие коррупции</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact-list">
+                <h4>Контакты</h4>
+                <a class="footer-item" href="tel:+78482952211">
+                    <span class="footer-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.22a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                    </span>
+                    <span>+7 (8482) 95-22-11</span>
+                </a>
+                <a class="footer-item" href="mailto:ctrtlt@63edu.ru">
+                    <span class="footer-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16v16H4z"/>
+                            <path d="m4 6 8 6 8-6"/>
+                        </svg>
+                    </span>
+                    <span>ctrtlt@63edu.ru</span>
+                </a>
+                <span class="footer-item">
+                    <span class="footer-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 21s-6-4.35-6-10a6 6 0 0 1 12 0c0 5.65-6 10-6 10z"/>
+                            <circle cx="12" cy="11" r="2.5"/>
+                        </svg>
+                    </span>
+                    <span>445007, Самарская область, г. Тольятти, ул. Победы, 7</span>
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modal-root" class="modal-root" aria-hidden="true">
+        <div class="modal-backdrop" data-close="modal"></div>
+        <div class="modal-window" role="dialog" aria-modal="true">
+            <button type="button" class="modal-close" data-close="modal" aria-label="Закрыть"></button>
+            <div class="modal-icon"></div>
+            <h2 class="modal-title"></h2>
+            <p class="modal-message"></p>
+            <button type="button" class="btn" data-close="modal">Понятно</button>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const triggers = document.querySelectorAll('[data-modal-target]');
+            const modals = document.querySelectorAll('.form-modal');
+
+            function close(modal) {
+                modal.classList.remove('is-open');
+                modal.setAttribute('aria-hidden', 'true');
+            }
+
+            function open(id) {
+                const modal = document.getElementById(`modal-${id}`);
+                if (!modal) return;
+                modals.forEach(m => close(m));
+                modal.classList.add('is-open');
+                modal.setAttribute('aria-hidden', 'false');
+            }
+
+            triggers.forEach(btn => {
+                btn.addEventListener('click', () => open(btn.dataset.modalTarget));
+            });
+
+            modals.forEach(modal => {
+                modal.addEventListener('click', (e) => {
+                    if (e.target.dataset.close === 'modal') {
+                        close(modal);
+                    }
+                });
+                const form = modal.querySelector('form');
+                if (form) {
+                    form.addEventListener('submit', (e) => {
+                        e.preventDefault();
+                        close(modal);
+                        window.showModal?.({
+                            title: 'Заявка отправлена',
+                            message: 'Мы получили ваши данные и скоро свяжемся с вами.'
+                        });
+                        form.reset();
+                    });
+                }
+            });
+        });
+    </script>
+    <script src="modals.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

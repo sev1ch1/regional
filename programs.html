@@ -1,0 +1,356 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог программ - ЦТРТЛТ</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="modals.css">
+</head>
+<body>
+    <header class="catalog-header">
+        <div class="shell catalog-nav">
+            <a class="logo" href="index.html">
+                <img src="img/logo.png" alt="ЦТРТЛТ">
+                <div class="logo-text-full"></div>
+            </a>
+            <nav class="catalog-menu">
+                <a href="programs.html" class="active">Программы</a>
+                <a href="#">Мероприятия</a>
+                <a href="#">О наших центрах</a>
+                <a href="#">Профориентация</a>
+                <a href="#">Трудоустройство</a>
+                <a href="#">Еще</a>
+            </nav>
+            <div class="catalog-contacts">
+                <div class="contact-item">
+                    <a href="tel:+73433748990">+7 (343) 374-89-90</a>
+                    <span>ЦОПП Свердловской обл.</span>
+                </div>
+                <div class="contact-item">
+                    <a href="tel:+73432545864">+7 (343) 254-58-64</a>
+                    <span>ЦОПП Социальная сфера</span>
+                </div>
+                <div class="catalog-actions">
+                    <button class="eye-btn" aria-label="Версия для слабовидящих"></button>
+                    <a class="btn small" href="#">Войти</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="catalog-hero">
+            <div class="shell catalog-hero-inner">
+                <div class="catalog-hero-head">
+                    <div class="catalog-hero-top">
+                        <h1>Программы обучения</h1>
+                        <a class="btn" href="#search">Составить свою программу</a>
+                    </div>
+                </div>
+                <div class="catalog-search-line" id="search">
+                    <input type="text" name="q" placeholder="Название программы или ключевые слова">
+                    <button type="button" aria-label="Искать">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="7" />
+                            <line x1="16.65" y1="16.65" x2="21" y2="21" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog-section" id="directions">
+            <div class="shell">
+                <div class="section-head">
+                    <h2>Популярные направления</h2>
+                    <p>Подборки по аудиториям - для школьников, студентов, работодателей и учебных заведений.</p>
+                </div>
+                <div class="catalog-filters">
+                    <button class="direction-tab active" data-category="all">Все</button>
+                    <button class="direction-tab" data-category="school">Школьникам</button>
+                    <button class="direction-tab" data-category="student">Студентам</button>
+                    <button class="direction-tab" data-category="adult">Взрослым</button>
+                    <button class="direction-tab" data-category="employer">Работодателям</button>
+                    <button class="direction-tab" data-category="org">Образовательным организациям</button>
+                </div>
+
+                <div class="catalog-layout">
+                    <aside class="catalog-sidebar">
+                        <button class="ghost-btn">Посмотреть на карте</button>
+
+                        <label class="sidebar-field">
+                            <span>Центры подготовки</span>
+                            <select id="filterCenter">
+                                <option>Все</option>
+                                <option>ЦОПП</option>
+                                <option>Партнерские</option>
+                            </select>
+                        </label>
+                        <label class="sidebar-field">
+                            <span>Компетенции</span>
+                            <select id="filterCompetence">
+                                <option>Любые</option>
+                                <option>IT</option>
+                                <option>Педагогика</option>
+                            </select>
+                        </label>
+                        <label class="sidebar-field">
+                            <span>Период обучения</span>
+                            <select id="filterPeriod">
+                                <option>Все</option>
+                                <option>Весь год</option>
+                                <option>Весна</option>
+                                <option>Осень</option>
+                            </select>
+                        </label>
+                        <label class="sidebar-field">
+                            <span>Организатор</span>
+                            <select id="filterOrganizer">
+                                <option>Все</option>
+                                <option>ЦТРТЛТ</option>
+                                <option>Партнеры</option>
+                            </select>
+                        </label>
+                        <label class="sidebar-field">
+                            <span>Населенный пункт</span>
+                            <select id="filterCity">
+                                <option>Все</option>
+                                <option>Самарская обл.</option>
+                                <option>Тольятти</option>
+                                <option>Самара</option>
+                            </select>
+                        </label>
+
+                        <div class="sidebar-group">
+                            <p>Форма обучения</p>
+                            <label class="check-row"><input type="checkbox" id="formRemote">Заочная</label>
+                            <label class="check-row"><input type="checkbox" id="formFulltime">Очная</label>
+                            <label class="check-row"><input type="checkbox" id="formMixed">Очно-заочная</label>
+                        </div>
+
+                        <div class="sidebar-group">
+                            <p>Дистанционно</p>
+                            <label class="check-row"><input type="checkbox" id="dotFull">Полностью с ДОТ</label>
+                            <label class="check-row"><input type="checkbox" id="dotPartial">Частично с ДОТ</label>
+                            <label class="check-row switch-row"><input type="checkbox" id="ovz">Доступно лицам с ОВЗ</label>
+                        </div>
+
+                        <div class="sidebar-group">
+                            <p>Стоимость обучения</p>
+                            <div class="price-range">
+                                <input type="number" id="priceMin" value="0">
+                                <input type="number" id="priceMax" value="500000">
+                            </div>
+                            <input type="range" id="priceSlider" min="0" max="500000" step="1000" value="500000" class="price-slider">
+                        </div>
+
+                        <label class="sidebar-field">
+                            <span>Проекты ЦОПП</span>
+                            <select id="filterProject">
+                                <option>Все</option>
+                                <option>Основные</option>
+                                <option>Социальные</option>
+                            </select>
+                        </label>
+
+                        <button class="ghost-btn full" id="resetFilters">Очистить фильтры</button>
+                    </aside>
+
+                    <div class="catalog-content">
+                        <div class="catalog-toolbar">
+                            <span id="programCount">Найдено 0 программ</span>
+                            <div class="sort-buttons">
+                                <button class="sort-btn active" data-sort="date">По дате добавления</button>
+                                <button class="sort-btn" data-sort="alpha">По алфавиту</button>
+                            </div>
+                        </div>
+                        <div class="catalog-grid" id="programList">
+                            <article class="program-card">
+                                <div class="program-thumb"></div>
+                                <div class="program-info">
+                                    <div class="program-meta-row">
+                                        <span class="program-tag">Школьникам</span>
+                                        <span class="program-label">Очная</span>
+                                    </div>
+                                    <h3>Профессиональные пробы</h3>
+                                    <p>Попробуйте себя в профессиях, посетите мастерские и выберите направление.</p>
+                                    <div class="program-meta">
+                                        <span>144 часов</span>
+                                        <span>Формат: очно</span>
+                                        <span>Стоимость: 12 000 руб.</span>
+                                    </div>
+                                    <div class="program-actions">
+                                        <a class="btn" href="signup.html">Оставить заявку</a>
+                                        <a class="link-ghost" href="#">Подробнее</a>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="program-card">
+                                <div class="program-thumb"></div>
+                                <div class="program-info">
+                                    <div class="program-meta-row">
+                                        <span class="program-tag">Студентам</span>
+                                        <span class="program-label">С применением ДОТ</span>
+                                    </div>
+                                    <h3>Дуальное обучение</h3>
+                                    <p>Практика на предприятии параллельно учебе. Наставники и индивидуальные траектории.</p>
+                                    <div class="program-meta">
+                                        <span>504 часа</span>
+                                        <span>Формат: очно</span>
+                                        <span>Стоимость: 45 000 руб.</span>
+                                    </div>
+                                    <div class="program-actions">
+                                        <a class="btn" href="signup.html">Оставить заявку</a>
+                                        <a class="link-ghost" href="#">Подробнее</a>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="program-card">
+                                <div class="program-thumb"></div>
+                                <div class="program-info">
+                                    <div class="program-meta-row">
+                                        <span class="program-tag">Работодателям</span>
+                                        <span class="program-label">Индивидуально</span>
+                                    </div>
+                                    <h3>Наставничество</h3>
+                                    <p>Программы адаптации, обучение наставников, поддержка корпоративных курсов.</p>
+                                    <div class="program-meta">
+                                        <span>16 часов</span>
+                                        <span>Формат: очно / онлайн</span>
+                                        <span>Стоимость: 8 000 руб.</span>
+                                    </div>
+                                    <div class="program-actions">
+                                        <a class="btn" href="signup.html">Оставить заявку</a>
+                                        <a class="link-ghost" href="#">Подробнее</a>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="program-card">
+                                <div class="program-thumb"></div>
+                                <div class="program-info">
+                                    <div class="program-meta-row">
+                                        <span class="program-tag">Колледжам</span>
+                                        <span class="program-label">Аудиторная</span>
+                                    </div>
+                                    <h3>Повышение квалификации</h3>
+                                    <p>Программы для преподавателей и мастеров, обновление методик и оборудования.</p>
+                                    <div class="program-meta">
+                                        <span>72 часа</span>
+                                        <span>Формат: очно / дистанционно</span>
+                                        <span>Стоимость: 60 000 руб.</span>
+                                    </div>
+                                    <div class="program-actions">
+                                        <a class="btn" href="signup.html">Оставить заявку</a>
+                                        <a class="link-ghost" href="#">Подробнее</a>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="program-card">
+                                <div class="program-thumb"></div>
+                                <div class="program-info">
+                                    <div class="program-meta-row">
+                                        <span class="program-tag">Взрослым</span>
+                                        <span class="program-label">С применением ДОТ</span>
+                                    </div>
+                                    <h3>Организация профмероприятий</h3>
+                                    <p>Дополнительная программа для педагогов по профориентации.</p>
+                                    <div class="program-meta">
+                                        <span>40 часов</span>
+                                        <span>Формат: очно</span>
+                                        <span>Стоимость: 30 000 руб.</span>
+                                    </div>
+                                    <div class="program-actions">
+                                        <a class="btn" href="signup.html">Оставить заявку</a>
+                                        <a class="link-ghost" href="#">Подробнее</a>
+                                    </div>
+                                </div>
+                            </article>
+                            <!-- Дополнительные карточки для заполнения списка -->
+                            <article class="program-card"><div class="program-thumb"></div><div class="program-info"><div class="program-meta-row"><span class="program-tag">Школьникам</span><span class="program-label">Онлайн</span></div><h3>Цифровые навыки</h3><p>Базовые цифровые компетенции для разных возрастов.</p><div class="program-meta"><span>24 часа</span><span>Формат: онлайн</span><span>Стоимость: 5 000 руб.</span></div><div class="program-actions"><a class="btn" href="signup.html">Оставить заявку</a><a class="link-ghost" href="#">Подробнее</a></div></div></article>
+                            <article class="program-card"><div class="program-thumb"></div><div class="program-info"><div class="program-meta-row"><span class="program-tag">Работодателям</span><span class="program-label">Очная</span></div><h3>Партнерские стажировки</h3><p>Стажировки у работодателей Самарской области.</p><div class="program-meta"><span>120 часов</span><span>Формат: очно</span><span>Стоимость: 90 000 руб.</span></div><div class="program-actions"><a class="btn" href="signup.html">Оставить заявку</a><a class="link-ghost" href="#">Подробнее</a></div></div></article>
+                            <article class="program-card"><div class="program-thumb"></div><div class="program-info"><div class="program-meta-row"><span class="program-tag">Колледжам</span><span class="program-label">Дистанционно</span></div><h3>Педагог будущего</h3><p>Обновление методик и инструментов обучения.</p><div class="program-meta"><span>90 часов</span><span>Формат: дистанционно</span><span>Стоимость: 70 000 руб.</span></div><div class="program-actions"><a class="btn" href="signup.html">Оставить заявку</a><a class="link-ghost" href="#">Подробнее</a></div></div></article>
+                            <article class="program-card"><div class="program-thumb"></div><div class="program-info"><div class="program-meta-row"><span class="program-tag">Студентам</span><span class="program-label">Очная</span></div><h3>Инженерные каникулы</h3><p>Практические интенсивы на базе лабораторий.</p><div class="program-meta"><span>80 часов</span><span>Формат: очно</span><span>Стоимость: 35 000 руб.</span></div><div class="program-actions"><a class="btn" href="signup.html">Оставить заявку</a><a class="link-ghost" href="#">Подробнее</a></div></div></article>
+                            <article class="program-card"><div class="program-thumb"></div><div class="program-info"><div class="program-meta-row"><span class="program-tag">Взрослым</span><span class="program-label">Очная</span></div><h3>Навыки soft skills</h3><p>Коммуникация, управление временем и командная работа.</p><div class="program-meta"><span>60 часов</span><span>Формат: очно</span><span>Стоимость: 25 000 руб.</span></div><div class="program-actions"><a class="btn" href="signup.html">Оставить заявку</a><a class="link-ghost" href="#">Подробнее</a></div></div></article>
+                        </div>
+                        <div class="catalog-pagination" id="pagination"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-wide">
+        <div class="shell footer-grid">
+            <div class="footer-brand">
+                <a class="logo" href="index.html">
+                    <img src="img/logo.png" alt="ЦТРТЛТ">
+                </a>
+            </div>
+            <div class="footer-nav">
+                <h4>Навигация</h4>
+                <ul>
+                    <li><a href="programs.html">Каталог программ</a></li>
+                    <li><a href="programs.html#career">Профориентация</a></li>
+                    <li><a href="programs.html#dual">Целевое обучение</a></li>
+                    <li><a href="programs.html#mentors">Наставничество</a></li>
+                    <li><a href="index.html#news">Календарь событий</a></li>
+                </ul>
+            </div>
+            <div class="footer-nav">
+                <h4>Документы</h4>
+                <ul>
+                    <li><a href="about.html">Сведения об организации</a></li>
+                    <li><a href="about.html#docs">Документы</a></li>
+                    <li><a href="about.html#services">Платные услуги</a></li>
+                    <li><a href="about.html#anti-corruption">Противодействие коррупции</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact-list">
+                <h4>Контакты</h4>
+                <a class="footer-item" href="tel:+78482952211">
+                    <span class="footer-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.22a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                    </span>
+                    <span>+7 (8482) 95-22-11</span>
+                </a>
+                <a class="footer-item" href="mailto:ctrtlt@63edu.ru">
+                    <span class="footer-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16v16H4z"/>
+                            <path d="m4 6 8 6 8-6"/>
+                        </svg>
+                    </span>
+                    <span>ctrtlt@63edu.ru</span>
+                </a>
+                <span class="footer-item">
+                    <span class="footer-icon" aria-hidden="true">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 21s-6-4.35-6-10a6 6 0 0 1 12 0c0 5.65-6 10-6 10z"/>
+                            <circle cx="12" cy="11" r="2.5"/>
+                        </svg>
+                    </span>
+                    <span>445007, Самарская область, г. Тольятти, ул. Победы, 7</span>
+                </span>
+                <a class="link-ghost" href="mailto:ctrtlt@63edu.ru?subject=Поддержка">Написать в техподдержку</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modal-root" class="modal-root" aria-hidden="true">
+        <div class="modal-backdrop" data-close="modal"></div>
+        <div class="modal-window" role="dialog" aria-modal="true">
+            <button type="button" class="modal-close" data-close="modal" aria-label="Закрыть"></button>
+            <div class="modal-icon"></div>
+            <h2 class="modal-title"></h2>
+            <p class="modal-message"></p>
+            <button type="button" class="btn" data-close="modal">Понятно</button>
+        </div>
+    </div>
+
+    <script src="modals.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

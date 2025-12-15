@@ -1,0 +1,639 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЦТРТЛТ — региональный центр профориентации</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="modals.css">
+</head>
+<body>
+    <header class="header-top" id="headerTop">
+        <div class="shell">
+            <div class="header-main-content">
+                <div class="header-logo-section">
+                    <a class="logo" href="index.html">
+                        <img src="img/logo.png" alt="ЦТРТЛТ">
+                        <div class="logo-text-full"></div>
+                    </a>
+                </div>
+                <div class="header-right-section">
+                    <form class="header-search" action="#" method="get">
+                        <input type="text" name="word" placeholder="поиск" class="search-input">
+                        <button type="submit" class="search-btn" aria-label="Поиск">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M7 12A5 5 0 1 0 7 2a5 5 0 0 0 0 10zM13 13l-3-3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                    </form>
+                    <div class="header-phone">
+                        <a href="tel:+78482952211" class="phone-link">
+                            <span class="phone-icon">📞</span>
+                            +7 (8482) 95-22-11
+                        </a>
+                    </div>
+                    <p class="header-slogan">Создаем будущее вместе</p>
+                </div>
+            </div>
+        </div>
+    </header>
+    <nav class="main-nav" id="mainNav">
+            <div class="shell">
+                <button class="nav-toggle" id="navToggle" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="mega-menu" id="megaMenu">
+                    <div class="mega-menu-content">
+                        <div class="mega-menu-column">
+                            <h3>О ЦЕНТРЕ</h3>
+                            <ul>
+                                <li><a href="#" onclick="return false;">О ЦОПП СО</a></li>
+                                <li><a href="#" onclick="return false;">Документы</a></li>
+                                <li><a href="#" onclick="return false;">Структура</a></li>
+                                <li><a href="#" onclick="return false;">Функциональные зоны</a></li>
+                                <li><a href="#" onclick="return false;">Новости</a></li>
+                                <li><a href="#" onclick="return false;">Сотрудничество</a></li>
+                                <li><a href="#" onclick="return false;">Контакты</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h3>ПРОЕКТЫ</h3>
+                            <ul>
+                                <li><a href="#" onclick="return false;">Собственные проекты</a></li>
+                                <li><a href="#" onclick="return false;">Проект "Содействие занятости"</a></li>
+                                <li><a href="#" onclick="return false;">Аналитика, мониторинг и прогнозирование</a></li>
+                                <li><a href="#" onclick="return false;">Мероприятия</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h3>ОБРАЗОВАТЕЛЬНАЯ ДЕЯТЕЛЬНОСТЬ</h3>
+                            <ul>
+                                <li><a href="#" onclick="return false;">Образовательные программы</a></li>
+                                <li><a href="#" onclick="return false;">Демонстрационный экзамен</a></li>
+                                <li><a href="#" onclick="return false;">Повышение квалификации преподавателей и мастеров производственного обучения</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h3>ПРОФОРИЕНТАЦИЯ</h3>
+                            <ul>
+                                <li><a href="#" onclick="return false;">Роль профориентации</a></li>
+                                <li><a href="#" onclick="return false;">Профессиональные пробы</a></li>
+                                <li><a href="#" onclick="return false;">Проект "Профстарт"</a></li>
+                                <li><a href="#" onclick="return false;">Проект "Первая профессия"</a></li>
+                                <li><a href="#" onclick="return false;">Пройти профтест</a></li>
+                            </ul>
+                        </div>
+                        <div class="mega-menu-column">
+                            <h3>НАШИ РЕСУРСЫ</h3>
+                            <ul>
+                                <li><a href="#" onclick="return false;">Материальные, кадровые, методические</a></li>
+                                <li><a href="#" onclick="return false;">Мастерские колледжей и техникумов</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="about.html">Сведения об образовательной организации</a>
+                    <ul class="sub-menu">
+                        <li><a href="index.html#news">Новости</a></li>
+                        <li><a href="about.html">Сведения об образовательной организации</a></li>
+                        <li><a href="programs.html#directions">Направления деятельности</a></li>
+                        <li><a href="about.html#services">Платные услуги</a></li>
+                        <li><a href="about.html#anti-corruption">Противодействие коррупции</a></li>
+                        <li><a href="about.html#docs">Охрана труда</a></li>
+                        <li><a href="index.html#contact">Контакты</a></li>
+                        <li><a href="signup.html#feedback">Обратная связь</a></li>
+                    </ul>
+                </div>
+                <div class="nav-item">
+                    <a href="programs.html">Направления деятельности</a>
+                    <ul class="sub-menu">
+                        <li><a href="programs.html#career">Профессиональная ориентация</a></li>
+                        <li><a href="programs.html#dual">Целевое обучение</a></li>
+                        <li><a href="programs.html#mentors">Наставничество</a></li>
+                        <li><a href="programs.html#dual">Дуальное обучение</a></li>
+                        <li><a href="programs.html#career">Базовый центр карьеры. Горячая линия</a></li>
+                        <li><a href="programs.html">Повышение квалификации пед.кадров</a></li>
+                        <li><a href="programs.html">IT-кафедра</a></li>
+                    </ul>
+                </div>
+                <div class="nav-item">
+                    <a href="index.html#news">Календарь</a>
+                </div>
+                <div class="nav-item">
+                    <a href="#info-systems">Информационные системы</a>
+                </div>
+            </div>
+        </nav>
+
+    <main>
+        <section class="main-directions-section" id="main-directions">
+            <div class="shell">
+                <h2 class="section-title">Основные направления</h2>
+                <div class="main-directions-tabs">
+                    <button class="direction-tab active" data-category="all">Все</button>
+                    <button class="direction-tab" data-category="school">Школьникам</button>
+                    <button class="direction-tab" data-category="student">Студентам</button>
+                    <button class="direction-tab" data-category="adult">Взрослым</button>
+                    <button class="direction-tab" data-category="employer">Работодателям</button>
+                    <button class="direction-tab" data-category="org">Образовательным организациям</button>
+                </div>
+                <div class="directions-grid" id="filteredDirections">
+                    <a class="direction-card" href="programs.html#career" data-categories="school,student">
+                        <div class="direction-card-image">
+                            <img src="img/Career-guidance-Uni-counseling.webp" alt="Профессиональная ориентация">
+                        </div>
+                        <div class="direction-card-overlay">
+                            <h3>Профессиональная ориентация</h3>
+                        </div>
+                    </a>
+                    <a class="direction-card" href="programs.html#career" data-categories="student,employer">
+                        <div class="direction-card-image">
+                            <img src="img/career-services--main-page-.jpeg" alt="Базовый центр карьеры">
+                        </div>
+                        <div class="direction-card-overlay">
+                            <span class="direction-badge">ГОРЯЧАЯ ЛИНИЯ</span>
+                            <h3>Базовый центр карьеры</h3>
+                        </div>
+                    </a>
+                    <a class="direction-card" href="programs.html#dual" data-categories="student,org,employer">
+                        <div class="direction-card-image">
+                            <img src="img/Дуалка_training-2874597_1280.jpg" alt="Дуальное обучение">
+                        </div>
+                        <div class="direction-card-overlay">
+                            <h3>Дуальное обучение</h3>
+                        </div>
+                    </a>
+                    <a class="direction-card" href="programs.html#dual" data-categories="student,employer,org">
+                        <div class="direction-card-image">
+                            <img src="img/cel_ob.jpg" alt="Целевое обучение">
+                        </div>
+                        <div class="direction-card-overlay">
+                            <h3>Целевое обучение</h3>
+                        </div>
+                    </a>
+                    <a class="direction-card" href="programs.html#mentors" data-categories="adult,employer,org">
+                        <div class="direction-card-image">
+                            <img src="img/01_students_table_tradefair_1200x675.webp" alt="Наставничество">
+                        </div>
+                        <div class="direction-card-overlay">
+                            <h3>Наставничество</h3>
+                        </div>
+                    </a>
+                    <a class="direction-card" href="programs.html" data-categories="adult,org">
+                        <div class="direction-card-image">
+                            <img src="img/kval.jpg" alt="Повышение квалификации пед.кадров">
+                        </div>
+                        <div class="direction-card-overlay">
+                            <h3>Повышение квалификации пед.кадров</h3>
+                        </div>
+                    </a>
+                    <a class="direction-card" href="programs.html" data-categories="student">
+                        <div class="direction-card-image">
+                            <img src="img/MON.jpg" alt="Ежемесячная выплата студентам ВУЗов">
+                        </div>
+                        <div class="direction-card-overlay">
+                            <h3>Ежемесячная выплата студентам ВУЗов, работающим на предприятиях ОПК</h3>
+                        </div>
+                    </a>
+                    <a class="direction-card" href="programs.html" data-categories="adult,employer">
+                        <div class="direction-card-image">
+                            <img src="img/содействие.png" alt="Содействие занятости">
+                        </div>
+                        <div class="direction-card-overlay">
+                            <h3>Содействие занятости</h3>
+                        </div>
+                    </a>
+                    <a class="direction-card" href="programs.html" data-categories="org,employer">
+                        <div class="direction-card-image">
+                            <img src="img/reg_sta.jpg" alt="Региональный стандарт">
+                        </div>
+                        <div class="direction-card-overlay">
+                            <h3>Региональный стандарт</h3>
+                        </div>
+                    </a>
+                    <a class="direction-card" href="programs.html" data-categories="school,student">
+                        <div class="direction-card-image">
+                            <img src="img/abili.png" alt="Реестр победителей Абилимпикс">
+                        </div>
+                        <div class="direction-card-overlay">
+                            <h3>Реестр победителей регионального чемпионата «Абилимпикс»</h3>
+                        </div>
+                    </a>
+                    <a class="direction-card" href="programs.html#it" data-categories="student,org">
+                        <div class="direction-card-image">
+                            <img src="img/ITkaf.jpg" alt="IT-кафедра">
+                        </div>
+                        <div class="direction-card-overlay">
+                            <h3>IT-кафедра</h3>
+                        </div>
+                    </a>
+                    <a class="direction-card" href="programs.html" data-categories="org,employer">
+                        <div class="direction-card-image">
+                            <img src="img/best.png" alt="Региональный конкурс лучших практик">
+                        </div>
+                        <div class="direction-card-overlay">
+                            <h3>Региональный конкурс лучших практик по трудоустройству</h3>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="news" id="news">
+            <div class="shell">
+                <div class="news-header">
+                    <h2 class="section-title">Последние события</h2>
+                    <div class="news-nav">
+                        <button class="news-arrow" id="newsPrev" aria-label="Предыдущая новость">
+                            <span aria-hidden="true">&larr;</span>
+                        </button>
+                        <div class="news-dots" id="newsDots" aria-label="Пагинация новостей"></div>
+                        <button class="news-arrow" id="newsNext" aria-label="Следующая новость">
+                            <span aria-hidden="true">&rarr;</span>
+                        </button>
+                    </div>
+                </div>
+                <div class="news-slider" id="newsSlider">
+                    <div class="news-track">
+                        <article class="news-card">
+                            <img src="img/career-services--main-page-.jpeg" alt="Завершён сбор материалов">
+                            <div>
+                                <p class="news-date">2025-12-08</p>
+                                <h3>Завершён сбор материалов регионального конкурса лучших практик по трудоустройству</h3>
+                                <p>Итоги собраны, лучшие практики будут представлены на площадке ЦТРТЛТ.</p>
+                                <a href="https://ctrtlt.ru/news" target="_blank" rel="noopener">Подробнее</a>
+                            </div>
+                        </article>
+                        <article class="news-card">
+                            <img src="img/ITkaf.jpg" alt="Профессиональная диагностика">
+                            <div>
+                                <p class="news-date">2025-12-03</p>
+                                <h3>Профессиональная диагностика для девятиклассников</h3>
+                                <p>Более 200 школьников прошли тестирование и получили маршруты развития.</p>
+                                <a href="https://ctrtlt.ru/news" target="_blank" rel="noopener">Подробнее</a>
+                            </div>
+                        </article>
+                        <article class="news-card">
+                            <img src="img/cel_ob.jpg" alt="В Самаре определили победителей">
+                            <div>
+                                <p class="news-date">2025-12-01</p>
+                                <h3>В Самаре определили победителей конкурса «Призвание - учить!»</h3>
+                                <p>Педагоги области получили награды за внедрение новых методик.</p>
+                                <a href="https://ctrtlt.ru/news" target="_blank" rel="noopener">Подробнее</a>
+                            </div>
+                        </article>
+                        <article class="news-card">
+                            <img src="img/gaz.jpg" alt="Продолжаем знакомить школьников">
+                            <div>
+                                <p class="news-date">2025-11-27</p>
+                                <h3>Продолжаем знакомить школьников с компетенциями проекта «Профессионалитет»</h3>
+                                <p>Очередной цикл профпроб прошёл на площадке Тольятти.</p>
+                                <a href="https://ctrtlt.ru/news" target="_blank" rel="noopener">Подробнее</a>
+                            </div>
+                        </article>
+                        <article class="news-card">
+                            <img src="img/MON.jpg" alt="IT-кафедра запускает лаборатории">
+                            <div>
+                                <p class="news-date">2025-11-20</p>
+                                <h3>IT-кафедра открыла новые лаборатории VR/AR</h3>
+                                <p>Студенты и педагоги могут бронировать оборудование для проектов.</p>
+                                <a href="https://ctrtlt.ru/news" target="_blank" rel="noopener">Подробнее</a>
+                            </div>
+                        </article>
+                        <article class="news-card">
+                            <img src="img/01_students_table_tradefair_1200x675.webp" alt="Наставничество">
+                            <div>
+                                <p class="news-date">2025-11-15</p>
+                                <h3>Запущена новая программа наставничества для колледжей</h3>
+                                <p>Фокус на поддержке студентов первых курсов и адаптации на практике.</p>
+                                <a href="https://ctrtlt.ru/news" target="_blank" rel="noopener">Подробнее</a>
+                            </div>
+                        </article>
+                        <article class="news-card">
+                            <img src="img/abili.png" alt="Выплаты студентам ОПК">
+                            <div>
+                                <p class="news-date">2025-11-10</p>
+                                <h3>Студенты ОПК получили ежемесячные выплаты</h3>
+                                <p>Обновлены условия участия и подача заявок через личный кабинет.</p>
+                                <a href="https://ctrtlt.ru/news" target="_blank" rel="noopener">Подробнее</a>
+                            </div>
+                        </article>
+                        <article class="news-card">
+                            <img src="img/reg_sta.jpg" alt="Календарь профпроб">
+                            <div>
+                                <p class="news-date">2025-11-05</p>
+                                <h3>Опубликован календарь профпроб на зиму 2025</h3>
+                                <p>Школы и колледжи могут бронировать даты через форму на сайте.</p>
+                                <a href="https://ctrtlt.ru/news" target="_blank" rel="noopener">Подробнее</a>
+                            </div>
+                        </article>
+                        <article class="news-card">
+                            <img src="img/содействие.png" alt="Дуальное обучение">
+                            <div>
+                                <p class="news-date">2025-10-28</p>
+                                <h3>Новый поток дуального обучения стартовал в Самаре</h3>
+                                <p>30 студентов отправились на практику к индустриальным партнёрам.</p>
+                                <a href="https://ctrtlt.ru/news" target="_blank" rel="noopener">Подробнее</a>
+                            </div>
+                        </article>
+                        <article class="news-card">
+                            <img src="img/best.png" alt="Региональный стандарт">
+                            <div>
+                                <p class="news-date">2025-10-20</p>
+                                <h3>Обновлён региональный стандарт профориентации</h3>
+                                <p>Добавлены новые индикаторы качества и методические материалы.</p>
+                                <a href="https://ctrtlt.ru/news" target="_blank" rel="noopener">Подробнее</a>
+                            </div>
+                        </article>
+                        <article class="news-card">
+                            <img src="img/содействие.png" alt="Цифровые навыки для школьников">
+                            <div>
+                                <p class="news-date">2025-10-12</p>
+                                <h3>Стартовал курс «Цифровые навыки» для школьников</h3>
+                                <p>70 участников из региона начали обучение базовым цифровым компетенциям.</p>
+                                <a href="https://ctrtlt.ru/news" target="_blank" rel="noopener">Подробнее</a>
+                            </div>
+                        </article>
+                        <article class="news-card">
+                            <img src="img/01_students_table_tradefair_1200x675.webp" alt="Форум наставников">
+                            <div>
+                                <p class="news-date">2025-10-05</p>
+                                <h3>Провели региональный форум наставников</h3>
+                                <p>Обсудили лучшие практики сопровождения студентов и молодых специалистов.</p>
+                                <a href="https://ctrtlt.ru/news" target="_blank" rel="noopener">Подробнее</a>
+                            </div>
+                        </article>
+                        <article class="news-card">
+                            <img src="img/ITkaf.jpg" alt="Набор на IT-кафедру">
+                            <div>
+                                <p class="news-date">2025-09-28</p>
+                                <h3>Открыт дополнительный набор на IT-кафедру</h3>
+                                <p>Запускаем вечерние группы по VR/AR, анализу данных и промышленной автоматизации.</p>
+                                <a href="https://ctrtlt.ru/news" target="_blank" rel="noopener">Подробнее</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 32px;">
+                    <a href="https://ctrtlt.ru/news/all" class="btn" target="_blank" rel="noopener">Все новости</a>
+                </div>
+            </div>
+        </section>
+<section class="info-systems" id="info-systems">
+            <div class="shell">
+                <h2>Оцените качество условий осуществления образовательной деятельности</h2>
+                <div class="info-categories">
+                    <a href="signup.html" class="info-category">Школьникам</a>
+                    <a href="signup.html" class="info-category">Студентам</a>
+                    <a href="signup.html" class="info-category">Работающим</a>
+                    <a href="signup.html" class="info-category">Образовательным организациям</a>
+                    <a href="signup.html" class="info-category">Работодателям</a>
+                </div>
+            </div>
+        </section>
+
+
+        
+        <section class="stats-section">
+            <div class="shell">
+                <h2 class="stats-title">Количество посетителей сайта <span class="stat-number stat-total" data-target="2546497">0</span></h2>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3 class="stat-number" data-target="238">0</h3>
+                        <p class="stat-label">Посетителей раздела<br/>Региональный стандарт</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-number" data-target="5892">0</h3>
+                        <p class="stat-label">Посетителей<br/>раздела Профориентация</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-number" data-target="9463">0</h3>
+                        <p class="stat-label">Посетителей<br/>раздела Дуальное обучение</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-number" data-target="3515">0</h3>
+                        <p class="stat-label">Посетителей<br/>раздела Наставничество</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="partners-section">
+            <div class="shell">
+                <h2 class="partners-title">Государственные информационные ресурсы</h2>
+                <div class="partners-slider" id="partnersSlider">
+                    <div class="partners-viewport">
+                        <div class="partners-track">
+                            <div class="partner-card">
+                                <div class="partner-logo">
+                                    <img src="img/герб сам обл.png" alt="Герб Самарской области">
+                                </div>
+                                <p class="partner-caption">Министерство труда, занятости и миграционной политики Самарской области</p>
+                            </div>
+                            <div class="partner-card">
+                                <div class="partner-logo">
+                                    <img src="img/Министерство науки и высшего образования российской федерации.svg" alt="Министерство науки и высшего образования РФ">
+                                </div>
+                                <p class="partner-caption">Министерство науки и высшего образования Российской Федерации</p>
+                            </div>
+                            <div class="partner-card">
+                                <div class="partner-logo">
+                                    <img src="img/Министерство просвещения Российской Федерации (2).png" alt="Министерство просвещения РФ">
+                                </div>
+                                <p class="partner-caption">Министерство просвещения Российской Федерации</p>
+                            </div>
+                            <div class="partner-card">
+                                <div class="partner-logo">
+                                    <img src="img/образ и наука.png" alt="Федеральная служба по надзору в сфере образования и науки">
+                                </div>
+                                <p class="partner-caption">Федеральная служба по надзору в сфере образования и науки</p>
+                            </div>
+                            <div class="partner-card">
+                                <div class="partner-logo">
+                                    <img src="img/герб сам обл.png" alt="Герб Самарской области">
+                                </div>
+                                <p class="partner-caption">Министерство образования Самарской области</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--<section class="cta">
+            <div class="shell">
+                <div>
+                    <p class="kicker">Горячая линия</p>
+                    <h2>+7 (8482) 95-22-11</h2>
+                    <p>Ответим на вопросы по целевому обучению, профориентации и сопровождению выпускников.</p>
+                </div>
+                <a class="btn" href="signup.html">Оставить заявку</a>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="shell contact-grid">
+                <div>
+                    <p class="kicker">Контакты</p>
+                    <h2>Всегда на связи</h2>
+                    <ul class="contact-list">
+                        <li>
+                            <span>Адрес</span>
+                            <p>445007, Самарская область, г. Тольятти, ул. Ворошилова, квартал 13, строение 7, 2 этаж</p>
+                        </li>
+                        <li>
+                            <span>Телефон</span>
+                            <a href="tel:+78482952211">+7 (8482) 95-22-11</a>
+                        </li>
+                        <li>
+                            <span>E-mail</span>
+                            <a href="mailto:ctrtlt@63edu.ru">ctrtlt@63edu.ru</a>
+                        </li>
+                        <li>
+                            <span>График</span>
+                            <p>Пн–Чт 08:48–17:00, Пт 08:48–16:00, перерыв 12:00–12:48</p>
+                        </li>
+                    </ul>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <label>
+                        <span>Имя</span>
+                        <input type="text" name="name" required>
+                    </label>
+                    <label>
+                        <span>Организация</span>
+                        <input type="text" name="org" required>
+                    </label>
+                    <label>
+                        <span>Телефон</span>
+                        <input type="tel" name="phone" required>
+                    </label>
+                    <label>
+                        <span>Сообщение</span>
+                        <textarea name="message" row="4" required></textarea>
+                    </label>
+                    <button class="btn" type="submit">Отправить</button>
+                </form>
+            </div>
+        </section>
+    </main>-->
+
+    <footer class="site-footer">
+        <div class="shell footer-contact">
+            <a class="footer-item" href="tel:+78482952211">
+                <span class="footer-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.22a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                </span>
+                <span>+7 (8482) 95-22-11</span>
+            </a>
+            <a class="footer-item" href="mailto:ctrtlt@63edu.ru">
+                <span class="footer-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 4h16v16H4z"/>
+                        <path d="m4 6 8 6 8-6"/>
+                    </svg>
+                </span>
+                <span>ctrtlt@63edu.ru</span>
+            </a>
+            <span class="footer-item">
+                <span class="footer-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 21s-6-4.35-6-10a6 6 0 0 1 12 0c0 5.65-6 10-6 10z"/>
+                        <circle cx="12" cy="11" r="2.5"/>
+                    </svg>
+                </span>
+                <span>445007, Самарская область, г. Тольятти, ул. Победы, 7, 2 этаж</span>
+            </span>
+        </div>
+    </footer>
+
+    <div id="modal-root" class="modal-root" aria-hidden="true">
+        <div class="modal-backdrop" data-close="modal"></div>
+        <div class="modal-window" role="dialog" aria-modal="true">
+            <button type="button" class="modal-close" data-close="modal" aria-label="Закрыть"></button>
+            <div class="modal-icon"></div>
+            <h2 class="modal-title"></h2>
+            <p class="modal-message"></p>
+            <button type="button" class="btn" data-close="modal">Понятно</button>
+        </div>
+    </div>
+
+    <script src="modals.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Резервный слайдер новостей: принудительно листает карточки
+        (function() {
+            const slider = document.getElementById('newsSlider');
+            const track = slider?.querySelector('.news-track');
+            const slides = track ? Array.from(track.children) : [];
+            const prev = document.getElementById('newsPrev');
+            const next = document.getElementById('newsNext');
+            const dots = document.getElementById('newsDots');
+            let idx = 0;
+            let timer = null;
+
+            if (!slider || !track || !slides.length) return;
+
+            const perView = () => window.innerWidth <= 900 ? 1 : 3;
+
+            const buildDots = () => {
+                if (!dots) return;
+                dots.innerHTML = '';
+                slides.forEach((_, i) => {
+                    const b = document.createElement('button');
+                    b.className = 'news-dot';
+                    b.type = 'button';
+                    b.setAttribute('aria-label', `Показать новость ${i + 1}`);
+                    b.addEventListener('click', () => { idx = i; update(); restart(); });
+                    dots.appendChild(b);
+                });
+            };
+
+            const update = () => {
+                const gap = parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap || '0') || 0;
+                const p = perView();
+                const slideWidth = (slider.clientWidth - gap * (p - 1)) / p;
+                slides.forEach(s => s.style.flex = `0 0 ${slideWidth}px`);
+                const max = Math.max(0, slides.length - p);
+                if (idx > max) idx = 0;
+                const offset = (slideWidth + gap) * idx;
+                track.style.transform = `translateX(-${offset}px)`;
+                if (dots) {
+                    Array.from(dots.children).forEach((dot, i) => dot.classList.toggle('active', i === idx));
+                }
+            };
+
+            const go = (d) => {
+                const p = perView();
+                const max = Math.max(0, slides.length - p);
+                idx += d;
+                if (idx < 0) idx = max;
+                if (idx > max) idx = 0;
+                update();
+            };
+
+            const restart = () => {
+                if (timer) clearInterval(timer);
+                timer = setInterval(() => go(1), 4000);
+            };
+
+            prev?.addEventListener('click', () => { go(-1); restart(); });
+            next?.addEventListener('click', () => { go(1); restart(); });
+            slider.addEventListener('mouseenter', () => { if (timer) clearInterval(timer); });
+            slider.addEventListener('mouseleave', restart);
+            window.addEventListener('resize', update);
+            window.addEventListener('load', update);
+
+            buildDots();
+            update();
+            restart();
+        })();
+    </script>
+</body>
+</html>
+
